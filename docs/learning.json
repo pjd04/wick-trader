@@ -1,41 +1,21 @@
 {
- "updated": "2026-11-29T09:20-05:00",
+ "updated": "2026-11-30T16:03-05:00",
  "live_settings": "200/252/10/0.15",
  "shadow_settings": "200/252/5/0.1",
  "shadow_since": "2026-11-06",
- "days": 14,
+ "days": 15,
  "days_needed": 126,
  "live": {
-  "total": -0.04730943109091279,
-  "sharpe": -2.5239145737701296
+  "total": -0.04532837855238303,
+  "sharpe": -2.3275561557540296
  },
  "shadow": {
-  "total": -0.025475406532927902,
-  "sharpe": -2.0776071973401855
+  "total": -0.02412443663584407,
+  "sharpe": -1.895216536979667
  },
  "promotions": [],
  "just_promoted": null,
  "report_card": [
-  {
-   "date": "2026-11-10",
-   "action": "hold",
-   "amount": 0.0,
-   "exposure": 0.453,
-   "after_1d": 0.0396,
-   "good_1d": null,
-   "after_5d": -0.0702,
-   "good_5d": null
-  },
-  {
-   "date": "2026-11-11",
-   "action": "hold",
-   "amount": 0.0,
-   "exposure": 0.446,
-   "after_1d": -0.0106,
-   "good_1d": null,
-   "after_5d": -0.1138,
-   "good_5d": null
-  },
   {
    "date": "2026-11-12",
    "action": "hold",
@@ -102,7 +82,9 @@
    "amount": 0.0,
    "exposure": 0.193,
    "after_1d": 0.1413,
-   "good_1d": null
+   "good_1d": null,
+   "after_5d": 0.1852,
+   "good_5d": null
   },
   {
    "date": "2026-11-23",
@@ -127,6 +109,18 @@
    "exposure": 0.158,
    "after_1d": 0.0486,
    "good_1d": null
+  },
+  {
+   "date": "2026-11-30",
+   "action": "catch-up buy",
+   "amount": 6635.54,
+   "exposure": 0.313
+  },
+  {
+   "date": "2026-11-30",
+   "action": "hold",
+   "amount": 0.0,
+   "exposure": 0.312
   }
  ],
  "hit_rate_5d": 0.4,
