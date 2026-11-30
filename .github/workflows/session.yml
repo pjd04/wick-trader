@@ -4,13 +4,7 @@ name: session
 # skips those). Several start times are listed so a skipped one doesn't matter: whichever starts
 # first runs the session, and the rest wait in line, see it's handled, and finish in seconds.
 on:
-  schedule:
-    - cron: "41 12 * * 1-5"    # 7:41 am ET winter / 8:41 am summer (waits for the open)
-    - cron: "17 13 * * 1-5"
-    - cron: "47 14 * * 1-5"
-    - cron: "23 16 * * 1-5"
-    - cron: "53 17 * * 1-5"
-    - cron: "29 19 * * 1-5"    # last chance before the 3:30 pm ET decision
+  # Schedule removed Nov 30, 2026: the bot now runs on the iMac.
   workflow_dispatch: {}
 
 permissions:
