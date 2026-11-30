@@ -1,19 +1,19 @@
 {
- "updated": "2026-11-29T16:50-05:00",
+ "updated": "2026-11-30T09:30-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 91960.28,
+ "equity": 92153.75,
  "start_equity": 100000.0,
- "total_pl": -8039.72,
- "total_pl_pct": -0.0804,
- "day_pl": -0.0,
- "day_pl_pct": -0.0,
- "position_value": 14371.42,
+ "total_pl": -7846.25,
+ "total_pl_pct": -0.0785,
+ "day_pl": 193.47,
+ "day_pl_pct": 0.0021,
+ "position_value": 14564.89,
  "avg_entry": 129.7091,
- "invested_pct": 0.156,
+ "invested_pct": 0.158,
  "signal": {
-  "exposure": 0.157,
-  "trend": 0,
+  "exposure": 0.313,
+  "trend": 1,
   "momentum": 1,
   "dip_buy": 0,
   "params": {
@@ -23,8 +23,8 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.0,
- "market_open": false,
+ "spy_day": 0.005,
+ "market_open": true,
  "halted": false,
  "history": [
   {
@@ -130,15 +130,13 @@
   {
    "date": "2026-11-29",
    "equity": 91960.28
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 92153.75
   }
  ],
  "actions": [
-  {
-   "date": "2026-11-12",
-   "action": "hold",
-   "amount": 0.0,
-   "exposure": 0.447
-  },
   {
    "date": "2026-11-13",
    "action": "hold",
@@ -192,6 +190,12 @@
    "action": "hold",
    "amount": 0.0,
    "exposure": 0.158
+  },
+  {
+   "date": "2026-11-30",
+   "action": "catch-up buy",
+   "amount": 6635.54,
+   "exposure": 0.313
   }
  ],
  "sleeve": {
@@ -202,13 +206,7 @@
   "pnl_today": 0.0,
   "day_trades_used": 0,
   "day_trade_limit": 3,
-  "bands": {
-   "time": "12:30",
-   "spy": 726.6,
-   "upper": 731.55,
-   "lower": 711.13,
-   "vwap": 724.37
-  },
+  "bands": null,
   "trades": [
    {
     "date": "2026-11-09",
@@ -309,10 +307,11 @@
     "reason": "end of day"
    }
   ],
-  "next_check": null
+  "next_check": "10:00"
  },
  "log": [
-  "Market closed."
+  "Missed yesterday's close decision, caught up at the open.",
+  "BUY $6,635.54 of UPRO"
  ],
  "chart": {
   "symbol": "UPRO",
@@ -487,13 +486,6 @@
    ]
   ],
   "daily": [
-   [
-    "2026-07-23",
-    136.68,
-    138.17,
-    134.88,
-    136.14
-   ],
    [
     "2026-07-24",
     136.5,
