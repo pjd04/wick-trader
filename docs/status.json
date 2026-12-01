@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-01T15:27-05:00",
+ "updated": "2026-12-01T15:39-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 92745.92,
+ "equity": 92782.56,
  "start_equity": 100000.0,
- "total_pl": -7254.08,
- "total_pl_pct": -0.0725,
- "day_pl": 619.38,
- "day_pl_pct": 0.0067,
- "position_value": 21792.6,
+ "total_pl": -7217.44,
+ "total_pl_pct": -0.0722,
+ "day_pl": 656.02,
+ "day_pl_pct": 0.0071,
+ "position_value": 21829.24,
  "avg_entry": 128.1968,
  "invested_pct": 0.235,
  "signal": {
-  "exposure": 0.311,
+  "exposure": 0.31,
   "trend": 1,
   "momentum": 1,
   "dip_buy": 0,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.0087,
+ "spy_day": 0.0092,
  "market_open": true,
  "halted": false,
  "history": [
@@ -137,16 +137,10 @@
   },
   {
    "date": "2026-12-01",
-   "equity": 92745.92
+   "equity": 92782.56
   }
  ],
  "actions": [
-  {
-   "date": "2026-11-17",
-   "action": "catch-up buy",
-   "amount": 16086.48,
-   "exposure": 0.656
-  },
   {
    "date": "2026-11-17",
    "action": "hold",
@@ -200,6 +194,12 @@
    "action": "hold",
    "amount": 0.0,
    "exposure": 0.312
+  },
+  {
+   "date": "2026-12-01",
+   "action": "hold",
+   "amount": 0.0,
+   "exposure": 0.311
   }
  ],
  "sleeve": {
@@ -211,11 +211,11 @@
   "day_trades_used": 0,
   "day_trade_limit": 3,
   "bands": {
-   "time": "15:02",
-   "spy": 739.25,
-   "upper": 742.32,
-   "lower": 725.42,
-   "vwap": 737.57
+   "time": "15:31",
+   "spy": 739.38,
+   "upper": 742.59,
+   "lower": 725.14,
+   "vwap": 737.73
   },
   "trades": [
    {
@@ -317,10 +317,10 @@
     "reason": "end of day"
    }
   ],
-  "next_check": "15:30"
+  "next_check": null
  },
  "log": [
-  "Watching. Decision after 15:30 ET."
+  "Today's decision is done. Watching until the close."
  ],
  "chart": {
   "symbol": "UPRO",
@@ -576,6 +576,13 @@
     128.11,
     128.11,
     128.11
+   ],
+   [
+    1796157300,
+    128.01,
+    128.01,
+    128.01,
+    128.01
    ]
   ],
   "daily": [
@@ -1207,7 +1214,7 @@
     126.03,
     128.11,
     124.97,
-    128.11
+    128.01
    ]
   ],
   "fills": [
