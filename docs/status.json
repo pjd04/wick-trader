@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-04T10:19-05:00",
+ "updated": "2026-12-04T10:31-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 92051.58,
+ "equity": 91939.11,
  "start_equity": 100000.0,
- "total_pl": -7948.42,
- "total_pl_pct": -0.0795,
- "day_pl": -661.12,
- "day_pl_pct": -0.0071,
- "position_value": 21098.26,
+ "total_pl": -8060.89,
+ "total_pl_pct": -0.0806,
+ "day_pl": -773.59,
+ "day_pl_pct": -0.0083,
+ "position_value": 20985.79,
  "avg_entry": 128.1968,
- "invested_pct": 0.229,
+ "invested_pct": 0.228,
  "signal": {
-  "exposure": 0.182,
+  "exposure": 0.181,
   "trend": 0,
   "momentum": 1,
   "dip_buy": 0,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.01,
+ "spy_day": -0.0117,
  "market_open": true,
  "halted": false,
  "history": [
@@ -149,7 +149,7 @@
   },
   {
    "date": "2026-12-04",
-   "equity": 92051.58
+   "equity": 91939.11
   }
  ],
  "actions": [
@@ -217,17 +217,28 @@
  "sleeve": {
   "enabled": true,
   "share": 0.25,
-  "position": null,
-  "pnl_total": 1960.78,
-  "pnl_today": 0.0,
+  "position": {
+   "date": "2026-12-04",
+   "time": "10:31",
+   "side": -1,
+   "side_name": "bet down",
+   "symbol": "SPXS",
+   "qty": 820,
+   "entry": 27.47,
+   "spy_at_entry": 730.52,
+   "value": 22517.2,
+   "open_pnl": -8.2
+  },
+  "pnl_total": 1952.58,
+  "pnl_today": -8.2,
   "day_trades_used": 0,
   "day_trade_limit": 3,
   "bands": {
-   "time": "10:03",
-   "spy": 731.95,
-   "upper": 741.74,
-   "lower": 731.45,
-   "vwap": 733.35
+   "time": "10:31",
+   "spy": 730.52,
+   "upper": 742.18,
+   "lower": 731.01,
+   "vwap": 732.3
   },
   "trades": [
    {
@@ -329,10 +340,11 @@
     "reason": "end of day"
    }
   ],
-  "next_check": "10:30"
+  "next_check": "11:00"
  },
  "log": [
-  "Watching. Decision after 15:30 ET."
+  "Watching. Decision after 15:30 ET.",
+  "Active sleeve: bet down, bought 820 SPXS at $27.47 (SPY 730.52 broke below the band)"
  ],
  "chart": {
   "symbol": "UPRO",
@@ -399,6 +411,13 @@
     123.84,
     122.96,
     123.84
+   ],
+   [
+    1796397600,
+    123.31,
+    123.31,
+    123.09,
+    123.09
    ]
   ],
   "daily": [
@@ -1044,7 +1063,7 @@
     125.04,
     126.09,
     122.61,
-    123.84
+    123.09
    ]
   ],
   "fills": [
