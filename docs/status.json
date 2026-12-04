@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-04T10:31-05:00",
+ "updated": "2026-12-04T10:44-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 91939.11,
+ "equity": 91944.33,
  "start_equity": 100000.0,
- "total_pl": -8060.89,
+ "total_pl": -8055.67,
  "total_pl_pct": -0.0806,
- "day_pl": -773.59,
+ "day_pl": -768.37,
  "day_pl_pct": -0.0083,
- "position_value": 20985.79,
+ "position_value": 21081.21,
  "avg_entry": 128.1968,
- "invested_pct": 0.228,
+ "invested_pct": 0.229,
  "signal": {
-  "exposure": 0.181,
+  "exposure": 0.182,
   "trend": 0,
   "momentum": 1,
   "dip_buy": 0,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.0117,
+ "spy_day": -0.0103,
  "market_open": true,
  "halted": false,
  "history": [
@@ -149,7 +149,7 @@
   },
   {
    "date": "2026-12-04",
-   "equity": 91939.11
+   "equity": 91944.33
   }
  ],
  "actions": [
@@ -226,11 +226,11 @@
    "qty": 820,
    "entry": 27.47,
    "spy_at_entry": 730.52,
-   "value": 22517.2,
-   "open_pnl": -8.2
+   "value": 22435.2,
+   "open_pnl": -90.2
   },
-  "pnl_total": 1952.58,
-  "pnl_today": -8.2,
+  "pnl_total": 1870.58,
+  "pnl_today": -90.2,
   "day_trades_used": 0,
   "day_trade_limit": 3,
   "bands": {
@@ -343,8 +343,7 @@
   "next_check": "11:00"
  },
  "log": [
-  "Watching. Decision after 15:30 ET.",
-  "Active sleeve: bet down, bought 820 SPXS at $27.47 (SPY 730.52 broke below the band)"
+  "Watching. Decision after 15:30 ET."
  ],
  "chart": {
   "symbol": "UPRO",
@@ -418,6 +417,27 @@
     123.31,
     123.09,
     123.09
+   ],
+   [
+    1796398200,
+    123.22,
+    123.22,
+    123.08,
+    123.08
+   ],
+   [
+    1796398500,
+    123.13,
+    123.13,
+    123.12,
+    123.12
+   ],
+   [
+    1796398800,
+    123.215,
+    123.215,
+    123.215,
+    123.215
    ]
   ],
   "daily": [
@@ -1063,7 +1083,7 @@
     125.04,
     126.09,
     122.61,
-    123.09
+    123.215
    ]
   ],
   "fills": [
