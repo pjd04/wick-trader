@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-04T11:21-05:00",
+ "updated": "2026-12-04T11:33-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 91947.74,
+ "equity": 91924.57,
  "start_equity": 100000.0,
- "total_pl": -8052.26,
- "total_pl_pct": -0.0805,
- "day_pl": -764.96,
- "day_pl_pct": -0.0083,
- "position_value": 21043.62,
+ "total_pl": -8075.43,
+ "total_pl_pct": -0.0808,
+ "day_pl": -788.13,
+ "day_pl_pct": -0.0085,
+ "position_value": 20991.75,
  "avg_entry": 128.1968,
- "invested_pct": 0.229,
+ "invested_pct": 0.228,
  "signal": {
-  "exposure": 0.182,
+  "exposure": 0.181,
   "trend": 0,
   "momentum": 1,
   "dip_buy": 0,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.011,
+ "spy_day": -0.0116,
  "market_open": true,
  "halted": false,
  "history": [
@@ -149,7 +149,7 @@
   },
   {
    "date": "2026-12-04",
-   "equity": 91947.74
+   "equity": 91924.57
   }
  ],
  "actions": [
@@ -217,28 +217,17 @@
  "sleeve": {
   "enabled": true,
   "share": 0.25,
-  "position": {
-   "date": "2026-12-04",
-   "time": "10:31",
-   "side": -1,
-   "side_name": "bet down",
-   "symbol": "SPXS",
-   "qty": 820,
-   "entry": 27.47,
-   "spy_at_entry": 730.52,
-   "value": 22476.2,
-   "open_pnl": -49.2
-  },
-  "pnl_total": 1911.58,
-  "pnl_today": -49.2,
-  "day_trades_used": 0,
+  "position": null,
+  "pnl_total": 1936.18,
+  "pnl_today": -24.6,
+  "day_trades_used": 1,
   "day_trade_limit": 3,
   "bands": {
-   "time": "11:00",
-   "spy": 729.93,
-   "upper": 742.64,
-   "lower": 730.56,
-   "vwap": 731.94
+   "time": "11:33",
+   "spy": 730.6,
+   "upper": 742.98,
+   "lower": 730.22,
+   "vwap": 731.72
   },
   "trades": [
    {
@@ -338,12 +327,27 @@
     "exit_time": "15:52",
     "pnl": 1363.2,
     "reason": "end of day"
+   },
+   {
+    "date": "2026-12-04",
+    "time": "10:31",
+    "side": -1,
+    "side_name": "bet down",
+    "symbol": "SPXS",
+    "qty": 820,
+    "entry": 27.47,
+    "spy_at_entry": 730.52,
+    "exit": 27.44,
+    "exit_time": "11:33",
+    "pnl": -24.6,
+    "reason": "rose back into the band"
    }
   ],
-  "next_check": "11:30"
+  "next_check": "12:00"
  },
  "log": [
-  "Watching. Decision after 15:30 ET."
+  "Watching. Decision after 15:30 ET.",
+  "Active sleeve: sold 820 SPXS at $27.44 (rose back into the band), P&L $-24.60"
  ],
  "chart": {
   "symbol": "UPRO",
@@ -466,6 +470,13 @@
     123.56,
     123.41,
     123.54
+   ],
+   [
+    1796401800,
+    123.67,
+    123.67,
+    123.67,
+    123.67
    ]
   ],
   "daily": [
@@ -1111,7 +1122,7 @@
     125.04,
     126.09,
     122.61,
-    123.54
+    123.67
    ]
   ],
   "fills": [
