@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07T10:57-05:00",
+ "updated": "2026-12-07T11:10-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 91392.57,
+ "equity": 91273.74,
  "start_equity": 100000.0,
- "total_pl": -8607.43,
- "total_pl_pct": -0.0861,
- "day_pl": -260.31,
- "day_pl_pct": -0.0028,
- "position_value": 11826.87,
+ "total_pl": -8726.26,
+ "total_pl_pct": -0.0873,
+ "day_pl": -379.14,
+ "day_pl_pct": -0.0041,
+ "position_value": 11770.84,
  "avg_entry": 127.1247,
  "invested_pct": 0.129,
  "signal": {
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.0072,
+ "spy_day": -0.0084,
  "market_open": true,
  "halted": false,
  "history": [
@@ -161,7 +161,7 @@
   },
   {
    "date": "2026-12-07",
-   "equity": 91392.57
+   "equity": 91273.74
   }
  ],
  "actions": [
@@ -229,17 +229,28 @@
  "sleeve": {
   "enabled": true,
   "share": 0.25,
-  "position": null,
-  "pnl_total": 1936.18,
-  "pnl_today": 0.0,
+  "position": {
+   "date": "2026-12-07",
+   "time": "11:01",
+   "side": -1,
+   "side_name": "bet down",
+   "symbol": "SPXS",
+   "qty": 785,
+   "entry": 28.53,
+   "spy_at_entry": 721.25,
+   "value": 22333.25,
+   "open_pnl": -62.8
+  },
+  "pnl_total": 1873.38,
+  "pnl_today": -62.8,
   "day_trades_used": 1,
   "day_trade_limit": 3,
   "bands": {
-   "time": "10:32",
-   "spy": 723.58,
-   "upper": 730.79,
-   "lower": 722.14,
-   "vwap": 723.65
+   "time": "11:01",
+   "spy": 721.25,
+   "upper": 731.28,
+   "lower": 721.65,
+   "vwap": 723.37
   },
   "trades": [
    {
@@ -355,7 +366,7 @@
     "reason": "rose back into the band"
    }
   ],
-  "next_check": "11:00"
+  "next_check": "11:30"
  },
  "log": [
   "Watching. Decision after 15:30 ET."
