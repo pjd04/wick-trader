@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-07T11:22-05:00",
+ "updated": "2026-12-07T11:35-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 91304.81,
+ "equity": 91331.91,
  "start_equity": 100000.0,
- "total_pl": -8695.19,
- "total_pl_pct": -0.087,
- "day_pl": -348.07,
- "day_pl_pct": -0.0038,
- "position_value": 11736.13,
+ "total_pl": -8668.09,
+ "total_pl_pct": -0.0867,
+ "day_pl": -320.97,
+ "day_pl_pct": -0.0035,
+ "position_value": 11703.41,
  "avg_entry": 127.1247,
- "invested_pct": 0.129,
+ "invested_pct": 0.128,
  "signal": {
   "exposure": 0.179,
   "trend": 0,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.0095,
+ "spy_day": -0.0104,
  "market_open": true,
  "halted": false,
  "history": [
@@ -161,7 +161,7 @@
   },
   {
    "date": "2026-12-07",
-   "equity": 91304.81
+   "equity": 91331.91
   }
  ],
  "actions": [
@@ -238,19 +238,19 @@
    "qty": 785,
    "entry": 28.53,
    "spy_at_entry": 721.25,
-   "value": 22396.05,
-   "open_pnl": 0.0
+   "value": 22458.85,
+   "open_pnl": 62.8
   },
-  "pnl_total": 1936.18,
-  "pnl_today": 0.0,
+  "pnl_total": 1998.98,
+  "pnl_today": 62.8,
   "day_trades_used": 1,
   "day_trade_limit": 3,
   "bands": {
-   "time": "11:01",
-   "spy": 721.25,
-   "upper": 731.28,
-   "lower": 721.65,
-   "vwap": 723.37
+   "time": "11:31",
+   "spy": 720.36,
+   "upper": 731.53,
+   "lower": 721.4,
+   "vwap": 722.98
   },
   "trades": [
    {
@@ -366,7 +366,7 @@
     "reason": "rose back into the band"
    }
   ],
-  "next_check": "11:30"
+  "next_check": "12:00"
  },
  "log": [
   "Watching. Decision after 15:30 ET."
@@ -485,6 +485,27 @@
     118.51,
     118.51,
     118.51
+   ],
+   [
+    1796660400,
+    118.42,
+    118.43,
+    118.42,
+    118.43
+   ],
+   [
+    1796660700,
+    118.17,
+    118.17,
+    117.98,
+    117.98
+   ],
+   [
+    1796661000,
+    118.15,
+    118.15,
+    118.15,
+    118.15
    ]
   ],
   "daily": [
@@ -1115,8 +1136,8 @@
     "2026-12-07",
     120.19,
     120.44,
-    118.51,
-    118.51
+    117.98,
+    118.15
    ]
   ],
   "fills": [
