@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07T12:00-05:00",
+ "updated": "2026-12-07T12:12-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 91291.13,
+ "equity": 91305.64,
  "start_equity": 100000.0,
- "total_pl": -8708.87,
- "total_pl_pct": -0.0871,
- "day_pl": -361.75,
- "day_pl_pct": -0.0039,
- "position_value": 11745.06,
+ "total_pl": -8694.36,
+ "total_pl_pct": -0.0869,
+ "day_pl": -347.24,
+ "day_pl_pct": -0.0038,
+ "position_value": 11771.34,
  "avg_entry": 127.1247,
  "invested_pct": 0.129,
  "signal": {
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.0092,
+ "spy_day": -0.0084,
  "market_open": true,
  "halted": false,
  "history": [
@@ -161,7 +161,7 @@
   },
   {
    "date": "2026-12-07",
-   "equity": 91291.13
+   "equity": 91305.64
   }
  ],
  "actions": [
@@ -358,8 +358,7 @@
   "next_check": "12:30"
  },
  "log": [
-  "Watching. Decision after 15:30 ET.",
-  "Active sleeve: sold 785 SPXS at $28.49 (rose back into the band), P&L $-31.40"
+  "Watching. Decision after 15:30 ET."
  ],
  "chart": {
   "symbol": "UPRO",
