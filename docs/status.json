@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-08T15:26-05:00",
+ "updated": "2026-12-08T15:38-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 91453.9,
+ "equity": 91441.51,
  "start_equity": 100000.0,
- "total_pl": -8546.1,
- "total_pl_pct": -0.0855,
- "day_pl": 184.94,
- "day_pl_pct": 0.002,
- "position_value": 11920.08,
+ "total_pl": -8558.49,
+ "total_pl_pct": -0.0856,
+ "day_pl": 172.55,
+ "day_pl_pct": 0.0019,
+ "position_value": 11907.69,
  "avg_entry": 127.1247,
  "invested_pct": 0.13,
  "signal": {
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.0053,
+ "spy_day": 0.0052,
  "market_open": true,
  "halted": false,
  "history": [
@@ -165,16 +165,10 @@
   },
   {
    "date": "2026-12-08",
-   "equity": 91453.9
+   "equity": 91441.51
   }
  ],
  "actions": [
-  {
-   "date": "2026-11-23",
-   "action": "hold",
-   "amount": 0.0,
-   "exposure": 0.154
-  },
   {
    "date": "2026-11-24",
    "action": "hold",
@@ -228,6 +222,12 @@
    "action": "hold",
    "amount": 0.0,
    "exposure": 0.178
+  },
+  {
+   "date": "2026-12-08",
+   "action": "hold",
+   "amount": 0.0,
+   "exposure": 0.188
   }
  ],
  "sleeve": {
@@ -239,11 +239,11 @@
   "day_trades_used": 2,
   "day_trade_limit": 3,
   "bands": {
-   "time": "15:01",
-   "spy": 724.69,
-   "upper": 729.32,
-   "lower": 714.54,
-   "vwap": 722.53
+   "time": "15:30",
+   "spy": 724.88,
+   "upper": 729.62,
+   "lower": 714.23,
+   "vwap": 722.65
   },
   "trades": [
    {
@@ -359,10 +359,10 @@
     "reason": "rose back into the band"
    }
   ],
-  "next_check": "15:30"
+  "next_check": null
  },
  "log": [
-  "Watching. Decision after 15:30 ET."
+  "Today's decision is done. Watching until the close."
  ],
  "chart": {
   "symbol": "UPRO",
@@ -520,6 +520,20 @@
     120.17,
     120.14,
     120.17
+   ],
+   [
+    1796761800,
+    120.2,
+    120.2,
+    120.2,
+    120.2
+   ],
+   [
+    1796762100,
+    120.06,
+    120.06,
+    120.06,
+    120.06
    ]
   ],
   "daily": [
@@ -1151,7 +1165,7 @@
     119.21,
     120.58,
     117.91,
-    120.17
+    120.06
    ]
   ],
   "fills": [
