@@ -170,9 +170,17 @@
   0.008435
  ],
  "prev": 703.42,
- "open": null,
- "done": [],
+ "open": 702.88,
+ "done": [
+  30
+ ],
  "entries_today": 0,
  "pnl_day_start": 1644.62,
- "bands": null
+ "bands": {
+  "time": "10:03",
+  "spy": 703.76,
+  "upper": 706.04,
+  "lower": 700.26,
+  "vwap": 703.58
+ }
 }
