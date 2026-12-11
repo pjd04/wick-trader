@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-11T10:19-05:00",
+ "updated": "2026-12-11T10:32-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 90094.21,
+ "equity": 90294.02,
  "start_equity": 100000.0,
- "total_pl": -9905.79,
- "total_pl_pct": -0.0991,
- "day_pl": -26.77,
- "day_pl_pct": -0.0003,
- "position_value": 10821.84,
+ "total_pl": -9705.98,
+ "total_pl_pct": -0.0971,
+ "day_pl": 173.04,
+ "day_pl_pct": 0.0019,
+ "position_value": 11021.65,
  "avg_entry": 127.1247,
- "invested_pct": 0.12,
+ "invested_pct": 0.122,
  "signal": {
-  "exposure": 0.181,
+  "exposure": 0.18,
   "trend": 0,
   "momentum": 1,
   "dip_buy": 0,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.0008,
+ "spy_day": 0.0053,
  "market_open": true,
  "halted": false,
  "history": [
@@ -177,7 +177,7 @@
   },
   {
    "date": "2026-12-11",
-   "equity": 90094.21
+   "equity": 90294.02
   }
  ],
  "actions": [
@@ -245,17 +245,28 @@
  "sleeve": {
   "enabled": true,
   "share": 0.25,
-  "position": null,
-  "pnl_total": 1644.62,
-  "pnl_today": 0.0,
+  "position": {
+   "date": "2026-12-11",
+   "time": "10:32",
+   "side": 1,
+   "side_name": "bet up",
+   "symbol": "SPXL",
+   "qty": 109,
+   "entry": 202.59,
+   "spy_at_entry": 707.25,
+   "value": 22079.58,
+   "open_pnl": -2.73
+  },
+  "pnl_total": 1641.89,
+  "pnl_today": -2.73,
   "day_trades_used": 2,
   "day_trade_limit": 3,
   "bands": {
-   "time": "10:03",
-   "spy": 703.76,
-   "upper": 706.04,
-   "lower": 700.26,
-   "vwap": 703.58
+   "time": "10:32",
+   "spy": 707.25,
+   "upper": 705.47,
+   "lower": 700.83,
+   "vwap": 703.87
   },
   "trades": [
    {
@@ -371,10 +382,11 @@
     "reason": "fell back into the band"
    }
   ],
-  "next_check": "10:30"
+  "next_check": "11:00"
  },
  "log": [
-  "Watching. Decision after 15:30 ET."
+  "Watching. Decision after 15:30 ET.",
+  "Active sleeve: bet up, bought 109 SPXL at $202.59 (SPY 707.25 broke above the band)"
  ],
  "chart": {
   "symbol": "UPRO",
@@ -448,6 +460,27 @@
     109.545,
     109.29,
     109.29
+   ],
+   [
+    1797002400,
+    109.79,
+    110.35,
+    109.79,
+    110.26
+   ],
+   [
+    1797002700,
+    110.23,
+    110.36,
+    109.965,
+    109.985
+   ],
+   [
+    1797003000,
+    110.83,
+    111.19,
+    110.785,
+    111.19
    ]
   ],
   "daily": [
@@ -1091,9 +1124,9 @@
    [
     "2026-12-11",
     109.05,
-    110.12,
+    110.995,
     108.73,
-    109.29
+    110.995
    ]
   ],
   "fills": [
