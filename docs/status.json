@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-11T11:21-05:00",
+ "updated": "2026-12-11T11:34-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 90535.03,
+ "equity": 90829.74,
  "start_equity": 100000.0,
- "total_pl": -9464.97,
- "total_pl_pct": -0.0946,
- "day_pl": 414.05,
- "day_pl_pct": 0.0046,
- "position_value": 11099.17,
+ "total_pl": -9170.26,
+ "total_pl_pct": -0.0917,
+ "day_pl": 708.76,
+ "day_pl_pct": 0.0079,
+ "position_value": 11197.67,
  "avg_entry": 127.1247,
  "invested_pct": 0.123,
  "signal": {
-  "exposure": 0.179,
+  "exposure": 0.178,
   "trend": 0,
   "momentum": 1,
   "dip_buy": 0,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.0081,
+ "spy_day": 0.0107,
  "market_open": true,
  "halted": false,
  "history": [
@@ -177,7 +177,7 @@
   },
   {
    "date": "2026-12-11",
-   "equity": 90535.03
+   "equity": 90829.74
   }
  ],
  "actions": [
@@ -254,19 +254,19 @@
    "qty": 109,
    "entry": 202.59,
    "spy_at_entry": 707.25,
-   "value": 22245.8,
-   "open_pnl": 163.49
+   "value": 22442.01,
+   "open_pnl": 359.7
   },
-  "pnl_total": 1808.11,
-  "pnl_today": 163.49,
+  "pnl_total": 2004.32,
+  "pnl_today": 359.7,
   "day_trades_used": 2,
   "day_trade_limit": 3,
   "bands": {
-   "time": "11:01",
-   "spy": 708.02,
-   "upper": 706.11,
-   "lower": 700.19,
-   "vwap": 704.79
+   "time": "11:30",
+   "spy": 710.12,
+   "upper": 706.25,
+   "lower": 700.05,
+   "vwap": 705.73
   },
   "trades": [
    {
@@ -382,7 +382,7 @@
     "reason": "fell back into the band"
    }
   ],
-  "next_check": "11:30"
+  "next_check": "12:00"
  },
  "log": [
   "Watching. Decision after 15:30 ET."
@@ -543,6 +543,27 @@
     111.91,
     111.445,
     111.89
+   ],
+   [
+    1797006000,
+    112.3,
+    112.3,
+    112.3,
+    112.3
+   ],
+   [
+    1797006300,
+    112.46,
+    112.53,
+    112.46,
+    112.53
+   ],
+   [
+    1797006600,
+    112.73,
+    112.98,
+    112.73,
+    112.97
    ]
   ],
   "daily": [
@@ -1186,9 +1207,9 @@
    [
     "2026-12-11",
     109.05,
-    111.91,
+    112.98,
     108.73,
-    111.89
+    112.97
    ]
   ],
   "fills": [
