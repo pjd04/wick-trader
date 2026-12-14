@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-14T09:55-05:00",
+ "updated": "2026-12-14T10:07-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 90501.77,
+ "equity": 90461.41,
  "start_equity": 100000.0,
- "total_pl": -9498.23,
- "total_pl_pct": -0.095,
- "day_pl": 235.04,
- "day_pl_pct": 0.0026,
- "position_value": 11159.02,
+ "total_pl": -9538.59,
+ "total_pl_pct": -0.0954,
+ "day_pl": 194.68,
+ "day_pl_pct": 0.0022,
+ "position_value": 11156.02,
  "avg_entry": 127.1247,
  "invested_pct": 0.123,
  "signal": {
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.0074,
+ "spy_day": 0.0069,
  "market_open": true,
  "halted": false,
  "history": [
@@ -189,7 +189,7 @@
   },
   {
    "date": "2026-12-14",
-   "equity": 90501.77
+   "equity": 90461.41
   }
  ],
  "actions": [
@@ -257,12 +257,29 @@
  "sleeve": {
   "enabled": true,
   "share": 0.25,
-  "position": null,
-  "pnl_total": 1644.62,
-  "pnl_today": 0.0,
+  "position": {
+   "date": "2026-12-14",
+   "time": "10:03",
+   "side": 1,
+   "side_name": "bet up",
+   "symbol": "SPXL",
+   "qty": 107,
+   "entry": 205.39,
+   "spy_at_entry": 710.62,
+   "value": 21938.21,
+   "open_pnl": -38.52
+  },
+  "pnl_total": 1606.1,
+  "pnl_today": -38.52,
   "day_trades_used": 1,
   "day_trade_limit": 3,
-  "bands": null,
+  "bands": {
+   "time": "10:03",
+   "spy": 710.62,
+   "upper": 709.97,
+   "lower": 702.96,
+   "vwap": 709.8
+  },
   "trades": [
    {
     "date": "2026-11-13",
@@ -377,7 +394,7 @@
     "reason": "fell back into the band"
    }
   ],
-  "next_check": "10:00"
+  "next_check": "10:30"
  },
  "log": [
   "Watching. Decision after 15:30 ET."
@@ -412,6 +429,27 @@
     112.86,
     112.71,
     112.71
+   ],
+   [
+    1797260100,
+    112.14,
+    112.14,
+    112.095,
+    112.095
+   ],
+   [
+    1797260400,
+    112.53,
+    112.8,
+    112.53,
+    112.545
+   ],
+   [
+    1797260700,
+    112.57,
+    112.57,
+    112.57,
+    112.57
    ]
   ],
   "daily": [
@@ -1043,7 +1081,7 @@
     111.26,
     112.86,
     111.26,
-    112.71
+    112.57
    ]
   ],
   "fills": [
