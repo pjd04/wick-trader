@@ -1,6 +1,15 @@
 {
  "day": "2026-12-15",
- "pos": null,
+ "pos": {
+  "date": "2026-12-15",
+  "time": "10:32",
+  "side": -1,
+  "side_name": "bet down",
+  "symbol": "SPXS",
+  "qty": 690,
+  "entry": 31.79,
+  "spy_at_entry": 695.21
+ },
  "day_trades": [
   "2026-11-09",
   "2026-11-11",
@@ -187,15 +196,16 @@
  "prev": 697.44,
  "open": 701.14,
  "done": [
-  30
+  30,
+  60
  ],
- "entries_today": 0,
+ "entries_today": 1,
  "pnl_day_start": 1377.12,
  "bands": {
-  "time": "10:03",
-  "spy": 698.17,
-  "upper": 703.43,
-  "lower": 695.16,
-  "vwap": 699.57
+  "time": "10:32",
+  "spy": 695.21,
+  "upper": 703.2,
+  "lower": 695.39,
+  "vwap": 697.93
  }
 }

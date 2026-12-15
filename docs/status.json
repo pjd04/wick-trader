@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-15T10:20-05:00",
+ "updated": "2026-12-15T10:32-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 89540.28,
+ "equity": 89531.36,
  "start_equity": 100000.0,
- "total_pl": -10459.72,
- "total_pl_pct": -0.1046,
- "day_pl": -90.24,
- "day_pl_pct": -0.001,
- "position_value": 10463.85,
+ "total_pl": -10468.64,
+ "total_pl_pct": -0.1047,
+ "day_pl": -99.16,
+ "day_pl_pct": -0.0011,
+ "position_value": 10454.93,
  "avg_entry": 127.1247,
  "invested_pct": 0.117,
  "signal": {
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.0029,
+ "spy_day": -0.0032,
  "market_open": true,
  "halted": false,
  "history": [
@@ -193,7 +193,7 @@
   },
   {
    "date": "2026-12-15",
-   "equity": 89540.28
+   "equity": 89531.36
   }
  ],
  "actions": [
@@ -261,17 +261,28 @@
  "sleeve": {
   "enabled": true,
   "share": 0.25,
-  "position": null,
-  "pnl_total": 1377.12,
-  "pnl_today": 0.0,
+  "position": {
+   "date": "2026-12-15",
+   "time": "10:32",
+   "side": -1,
+   "side_name": "bet down",
+   "symbol": "SPXS",
+   "qty": 690,
+   "entry": 31.79,
+   "spy_at_entry": 695.21,
+   "value": 21928.2,
+   "open_pnl": -6.9
+  },
+  "pnl_total": 1370.22,
+  "pnl_today": -6.9,
   "day_trades_used": 2,
   "day_trade_limit": 3,
   "bands": {
-   "time": "10:03",
-   "spy": 698.17,
-   "upper": 703.43,
-   "lower": 695.16,
-   "vwap": 699.57
+   "time": "10:32",
+   "spy": 695.21,
+   "upper": 703.2,
+   "lower": 695.39,
+   "vwap": 697.93
   },
   "trades": [
    {
@@ -387,10 +398,11 @@
     "reason": "fell back into the band"
    }
   ],
-  "next_check": "10:30"
+  "next_check": "11:00"
  },
  "log": [
-  "Watching. Decision after 15:30 ET."
+  "Watching. Decision after 15:30 ET.",
+  "Active sleeve: bet down, bought 690 SPXS at $31.79 (SPY 695.21 broke below the band)"
  ],
  "chart": {
   "symbol": "UPRO",
@@ -450,6 +462,20 @@
     105.54,
     105.42,
     105.42
+   ],
+   [
+    1797348000,
+    105.95,
+    106.23,
+    105.86,
+    106.17
+   ],
+   [
+    1797348300,
+    106.05,
+    106.05,
+    105.47,
+    105.62
    ]
   ],
   "daily": [
@@ -1081,7 +1107,7 @@
     108.36,
     108.36,
     105.21,
-    105.42
+    105.62
    ]
   ],
   "fills": [
