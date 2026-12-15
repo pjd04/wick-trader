@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-15T10:32-05:00",
+ "updated": "2026-12-15T10:45-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 89531.36,
+ "equity": 89524.0,
  "start_equity": 100000.0,
- "total_pl": -10468.64,
- "total_pl_pct": -0.1047,
- "day_pl": -99.16,
- "day_pl_pct": -0.0011,
- "position_value": 10454.93,
+ "total_pl": -10476.0,
+ "total_pl_pct": -0.1048,
+ "day_pl": -106.52,
+ "day_pl_pct": -0.0012,
+ "position_value": 10461.37,
  "avg_entry": 127.1247,
  "invested_pct": 0.117,
  "signal": {
@@ -193,7 +193,7 @@
   },
   {
    "date": "2026-12-15",
-   "equity": 89531.36
+   "equity": 89524.0
   }
  ],
  "actions": [
@@ -270,11 +270,11 @@
    "qty": 690,
    "entry": 31.79,
    "spy_at_entry": 695.21,
-   "value": 21928.2,
-   "open_pnl": -6.9
+   "value": 21924.75,
+   "open_pnl": -10.35
   },
-  "pnl_total": 1370.22,
-  "pnl_today": -6.9,
+  "pnl_total": 1366.77,
+  "pnl_today": -10.35,
   "day_trades_used": 2,
   "day_trade_limit": 3,
   "bands": {
@@ -401,8 +401,7 @@
   "next_check": "11:00"
  },
  "log": [
-  "Watching. Decision after 15:30 ET.",
-  "Active sleeve: bet down, bought 690 SPXS at $31.79 (SPY 695.21 broke below the band)"
+  "Watching. Decision after 15:30 ET."
  ],
  "chart": {
   "symbol": "UPRO",
@@ -476,6 +475,27 @@
     106.05,
     105.47,
     105.62
+   ],
+   [
+    1797348600,
+    105.325,
+    105.355,
+    105.325,
+    105.355
+   ],
+   [
+    1797348900,
+    105.32,
+    105.42,
+    105.32,
+    105.38
+   ],
+   [
+    1797349500,
+    105.38,
+    105.41,
+    105.38,
+    105.41
    ]
   ],
   "daily": [
@@ -1107,7 +1127,7 @@
     108.36,
     108.36,
     105.21,
-    105.62
+    105.38
    ]
   ],
   "fills": [
