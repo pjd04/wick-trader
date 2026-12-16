@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-16T10:20-05:00",
+ "updated": "2026-12-16T10:32-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 89283.33,
+ "equity": 89240.66,
  "start_equity": 100000.0,
- "total_pl": -10716.67,
- "total_pl_pct": -0.1072,
- "day_pl": 132.91,
- "day_pl_pct": 0.0015,
- "position_value": 10283.4,
+ "total_pl": -10759.34,
+ "total_pl_pct": -0.1076,
+ "day_pl": 90.24,
+ "day_pl_pct": 0.001,
+ "position_value": 10240.73,
  "avg_entry": 127.1247,
  "invested_pct": 0.115,
  "signal": {
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.0046,
+ "spy_day": 0.0031,
  "market_open": true,
  "halted": false,
  "history": [
@@ -197,7 +197,7 @@
   },
   {
    "date": "2026-12-16",
-   "equity": 89283.33
+   "equity": 89240.66
   }
  ],
  "actions": [
@@ -271,11 +271,11 @@
   "day_trades_used": 2,
   "day_trade_limit": 3,
   "bands": {
-   "time": "10:03",
-   "spy": 689.34,
-   "upper": 694.09,
-   "lower": 686.36,
-   "vwap": 690.51
+   "time": "10:32",
+   "spy": 690.73,
+   "upper": 694.31,
+   "lower": 686.14,
+   "vwap": 690.84
   },
   "trades": [
    {
@@ -391,7 +391,7 @@
     "reason": "rose back into the band"
    }
   ],
-  "next_check": "10:30"
+  "next_check": "11:00"
  },
  "log": [
   "Watching. Decision after 15:30 ET."
