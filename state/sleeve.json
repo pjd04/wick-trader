@@ -1,6 +1,15 @@
 {
  "day": "2026-12-16",
- "pos": null,
+ "pos": {
+  "date": "2026-12-16",
+  "time": "14:36",
+  "side": 1,
+  "side_name": "bet up",
+  "symbol": "SPXL",
+  "qty": 113,
+  "entry": 193.5515,
+  "spy_at_entry": 697.12
+ },
  "day_trades": [
   "2026-11-09",
   "2026-11-11",
@@ -210,15 +219,16 @@
   180,
   210,
   240,
-  270
+  270,
+  300
  ],
- "entries_today": 0,
+ "entries_today": 1,
  "pnl_day_start": 1301.22,
  "bands": {
-  "time": "14:03",
-  "spy": 696.72,
-  "upper": 696.75,
-  "lower": 683.71,
-  "vwap": 691.66
+  "time": "14:36",
+  "spy": 697.12,
+  "upper": 697.11,
+  "lower": 683.35,
+  "vwap": 692.08
  }
 }

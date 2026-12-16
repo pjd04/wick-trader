@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-16T14:28-05:00",
+ "updated": "2026-12-16T14:36-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 89525.26,
+ "equity": 89525.82,
  "start_equity": 100000.0,
- "total_pl": -10474.74,
+ "total_pl": -10474.18,
  "total_pl_pct": -0.1047,
- "day_pl": 374.84,
+ "day_pl": 375.4,
  "day_pl_pct": 0.0042,
- "position_value": 10525.33,
+ "position_value": 10525.89,
  "avg_entry": 127.1247,
  "invested_pct": 0.118,
  "signal": {
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.013,
+ "spy_day": 0.0124,
  "market_open": true,
  "halted": false,
  "history": [
@@ -197,7 +197,7 @@
   },
   {
    "date": "2026-12-16",
-   "equity": 89525.26
+   "equity": 89525.82
   }
  ],
  "actions": [
@@ -265,17 +265,28 @@
  "sleeve": {
   "enabled": true,
   "share": 0.25,
-  "position": null,
-  "pnl_total": 1301.22,
-  "pnl_today": 0.0,
+  "position": {
+   "date": "2026-12-16",
+   "time": "14:36",
+   "side": 1,
+   "side_name": "bet up",
+   "symbol": "SPXL",
+   "qty": 113,
+   "entry": 193.5515,
+   "spy_at_entry": 697.12,
+   "value": 21867.76,
+   "open_pnl": -3.56
+  },
+  "pnl_total": 1297.66,
+  "pnl_today": -3.56,
   "day_trades_used": 2,
   "day_trade_limit": 3,
   "bands": {
-   "time": "14:03",
-   "spy": 696.72,
-   "upper": 696.75,
-   "lower": 683.71,
-   "vwap": 691.66
+   "time": "14:36",
+   "spy": 697.12,
+   "upper": 697.11,
+   "lower": 683.35,
+   "vwap": 692.08
   },
   "trades": [
    {
@@ -391,10 +402,11 @@
     "reason": "rose back into the band"
    }
   ],
-  "next_check": "14:30"
+  "next_check": "15:00"
  },
  "log": [
-  "Watching. Decision after 15:30 ET."
+  "Watching. Decision after 15:30 ET.",
+  "Active sleeve: bet up, bought 113 SPXL at $193.55 (SPY 697.12 broke above the band)"
  ],
  "chart": {
   "symbol": "UPRO",
