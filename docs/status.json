@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-16T15:50-05:00",
+ "updated": "2026-12-16T16:03-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 89524.77,
+ "equity": 89469.26,
  "start_equity": 100000.0,
- "total_pl": -10475.23,
- "total_pl_pct": -0.1048,
- "day_pl": 374.35,
- "day_pl_pct": 0.0042,
- "position_value": 10524.44,
+ "total_pl": -10530.74,
+ "total_pl_pct": -0.1053,
+ "day_pl": 318.84,
+ "day_pl_pct": 0.0036,
+ "position_value": 10463.85,
  "avg_entry": 127.1247,
- "invested_pct": 0.118,
+ "invested_pct": 0.117,
  "signal": {
-  "exposure": 0.179,
+  "exposure": 0.18,
   "trend": 0,
   "momentum": 1,
   "dip_buy": 0,
@@ -23,8 +23,8 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.0124,
- "market_open": true,
+ "spy_day": 0.011,
+ "market_open": false,
  "halted": false,
  "history": [
   {
@@ -197,7 +197,7 @@
   },
   {
    "date": "2026-12-16",
-   "equity": 89524.77
+   "equity": 89469.26
   }
  ],
  "actions": [
@@ -394,8 +394,7 @@
   "next_check": null
  },
  "log": [
-  "Today's decision is done. Watching until the close.",
-  "Active sleeve: sold 113 SPXL at $193.60 (end of day), P&L $+5.48"
+  "Market closed."
  ],
  "chart": {
   "symbol": "UPRO",
@@ -669,9 +668,16 @@
    [
     1797454200,
     105.88,
-    105.88,
+    106.335,
     105.86,
-    105.86
+    106.33
+   ],
+   [
+    1797454500,
+    106.505,
+    106.59,
+    105.7,
+    105.7
    ]
   ],
   "daily": [
@@ -1308,9 +1314,9 @@
    [
     "2026-12-16",
     103.83,
-    106.58,
+    106.59,
     102.0,
-    105.86
+    105.7
    ]
   ],
   "fills": [
