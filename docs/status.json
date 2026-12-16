@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-16T15:26-05:00",
+ "updated": "2026-12-16T15:38-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 89596.07,
+ "equity": 89629.72,
  "start_equity": 100000.0,
- "total_pl": -10403.93,
- "total_pl_pct": -0.104,
- "day_pl": 445.65,
- "day_pl_pct": 0.005,
- "position_value": 10551.11,
+ "total_pl": -10370.28,
+ "total_pl_pct": -0.1037,
+ "day_pl": 479.3,
+ "day_pl_pct": 0.0054,
+ "position_value": 10561.03,
  "avg_entry": 127.1247,
  "invested_pct": 0.118,
  "signal": {
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.0133,
+ "spy_day": 0.0135,
  "market_open": true,
  "halted": false,
  "history": [
@@ -197,16 +197,10 @@
   },
   {
    "date": "2026-12-16",
-   "equity": 89596.07
+   "equity": 89629.72
   }
  ],
  "actions": [
-  {
-   "date": "2026-12-02",
-   "action": "hold",
-   "amount": 0.0,
-   "exposure": 0.311
-  },
   {
    "date": "2026-12-03",
    "action": "hold",
@@ -260,6 +254,12 @@
    "action": "hold",
    "amount": 0.0,
    "exposure": 0.183
+  },
+  {
+   "date": "2026-12-16",
+   "action": "hold",
+   "amount": 0.0,
+   "exposure": 0.178
   }
  ],
  "sleeve": {
@@ -274,19 +274,19 @@
    "qty": 113,
    "entry": 193.5515,
    "spy_at_entry": 697.12,
-   "value": 21916.35,
-   "open_pnl": 45.03
+   "value": 21940.08,
+   "open_pnl": 68.76
   },
-  "pnl_total": 1346.25,
-  "pnl_today": 45.03,
+  "pnl_total": 1369.98,
+  "pnl_today": 68.76,
   "day_trades_used": 2,
   "day_trade_limit": 3,
   "bands": {
-   "time": "15:01",
-   "spy": 697.15,
-   "upper": 696.82,
-   "lower": 683.64,
-   "vwap": 692.35
+   "time": "15:30",
+   "spy": 698.01,
+   "upper": 697.5,
+   "lower": 682.96,
+   "vwap": 692.94
   },
   "trades": [
    {
@@ -402,10 +402,10 @@
     "reason": "rose back into the band"
    }
   ],
-  "next_check": "15:30"
+  "next_check": null
  },
  "log": [
-  "Watching. Decision after 15:30 ET."
+  "Today's decision is done. Watching until the close."
  ],
  "chart": {
   "symbol": "UPRO",
@@ -647,6 +647,20 @@
     106.58,
     106.38,
     106.58
+   ],
+   [
+    1797453000,
+    106.11,
+    106.11,
+    106.11,
+    106.11
+   ],
+   [
+    1797453300,
+    106.33,
+    106.33,
+    106.33,
+    106.33
    ]
   ],
   "daily": [
@@ -1285,7 +1299,7 @@
     103.83,
     106.58,
     102.0,
-    106.58
+    106.33
    ]
   ],
   "fills": [
