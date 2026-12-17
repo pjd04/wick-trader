@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-17T11:33-05:00",
+ "updated": "2026-12-17T11:46-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 90337.47,
+ "equity": 90369.21,
  "start_equity": 100000.0,
- "total_pl": -9662.53,
- "total_pl_pct": -0.0966,
- "day_pl": 854.8,
- "day_pl_pct": 0.0096,
- "position_value": 11332.53,
+ "total_pl": -9630.79,
+ "total_pl_pct": -0.0963,
+ "day_pl": 886.54,
+ "day_pl_pct": 0.0099,
+ "position_value": 11364.27,
  "avg_entry": 127.1247,
- "invested_pct": 0.125,
+ "invested_pct": 0.126,
  "signal": {
   "exposure": 0.168,
   "trend": 0,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.0271,
+ "spy_day": 0.028,
  "market_open": true,
  "halted": false,
  "history": [
@@ -201,7 +201,7 @@
   },
   {
    "date": "2026-12-17",
-   "equity": 90337.47
+   "equity": 90369.21
   }
  ],
  "actions": [
@@ -398,8 +398,7 @@
   "next_check": "12:00"
  },
  "log": [
-  "Watching. Decision after 15:30 ET.",
-  "Active sleeve: signal to go long, but 3 day trades used in 5 days (limit 3). Skipped."
+  "Watching. Decision after 15:30 ET."
  ],
  "chart": {
   "symbol": "UPRO",
@@ -459,6 +458,13 @@
     114.07,
     114.07,
     114.07
+   ],
+   [
+    1797525600,
+    114.49,
+    114.49,
+    114.49,
+    114.49
    ]
   ],
   "daily": [
@@ -1102,9 +1108,9 @@
    [
     "2026-12-17",
     110.395,
-    114.07,
+    114.49,
     110.31,
-    114.07
+    114.49
    ]
   ],
   "fills": [
