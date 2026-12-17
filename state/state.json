@@ -2,7 +2,7 @@
  "account": "PA34J0XP5K55",
  "start_equity": 100000.0,
  "peak": 100060.02,
- "last_decision": "2026-12-16",
+ "last_decision": "2026-12-17",
  "halted": false,
  "history": [
   {
@@ -179,7 +179,7 @@
   },
   {
    "date": "2026-12-17",
-   "equity": 90491.33
+   "equity": 90455.48
   }
  ],
  "actions": [
@@ -362,6 +362,12 @@
    "action": "hold",
    "amount": 0.0,
    "exposure": 0.178
+  },
+  {
+   "date": "2026-12-17",
+   "action": "hold",
+   "amount": 0.0,
+   "exposure": 0.165
   }
  ]
 }
