@@ -218,15 +218,16 @@
  "open": 716.97,
  "done": [
   30,
-  60
+  60,
+  90
  ],
  "entries_today": 0,
  "pnl_day_start": 1306.7,
  "bands": {
-  "time": "10:32",
-  "spy": 720.62,
-  "upper": 721.63,
-  "lower": 714.43,
-  "vwap": 718.49
+  "time": "11:01",
+  "spy": 724.9,
+  "upper": 722.66,
+  "lower": 713.41,
+  "vwap": 719.8
  }
 }
