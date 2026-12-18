@@ -1,39 +1,29 @@
 {
- "updated": "2026-12-17T16:02-05:00",
+ "updated": "2026-12-18T16:00-05:00",
  "live_settings": "200/252/10/0.15",
  "shadow_settings": "200/252/5/0.1",
  "shadow_since": "2026-11-06",
- "days": 28,
+ "days": 29,
  "days_needed": 126,
  "live": {
-  "total": -0.05830248755900447,
-  "sharpe": -2.0701369388828725
+  "total": -0.051529776722442744,
+  "sharpe": -1.765913010836782
  },
  "shadow": {
-  "total": -0.03287676612375556,
-  "sharpe": -1.7803737566614843
+  "total": -0.028238270255178444,
+  "sharpe": -1.4789047687795214
  },
  "promotions": [],
  "just_promoted": null,
  "report_card": [
   {
-   "date": "2026-12-02",
-   "action": "hold",
-   "amount": 0.0,
-   "exposure": 0.311,
-   "after_1d": 0.0013,
-   "good_1d": null,
-   "after_5d": -0.0572,
-   "good_5d": null
-  },
-  {
    "date": "2026-12-03",
    "action": "hold",
    "amount": 0.0,
    "exposure": 0.317,
-   "after_1d": -0.045,
+   "after_1d": -0.0451,
    "good_1d": null,
-   "after_5d": -0.1412,
+   "after_5d": -0.1413,
    "good_5d": null
   },
   {
@@ -43,7 +33,7 @@
    "exposure": 0.179,
    "after_1d": -0.0286,
    "good_1d": true,
-   "after_5d": -0.0939,
+   "after_5d": -0.0938,
    "good_5d": true
   },
   {
@@ -81,9 +71,9 @@
    "action": "hold",
    "amount": 0.0,
    "exposure": 0.183,
-   "after_1d": 0.0076,
+   "after_1d": 0.0077,
    "good_1d": null,
-   "after_5d": 0.0633,
+   "after_5d": 0.0636,
    "good_5d": null
   },
   {
@@ -91,8 +81,10 @@
    "action": "hold",
    "amount": 0.0,
    "exposure": 0.18,
-   "after_1d": -0.0334,
-   "good_1d": null
+   "after_1d": -0.0335,
+   "good_1d": null,
+   "after_5d": 0.1019,
+   "good_5d": null
   },
   {
    "date": "2026-12-14",
@@ -115,14 +107,22 @@
    "action": "hold",
    "amount": 0.0,
    "exposure": 0.178,
-   "after_1d": 0.0987,
+   "after_1d": 0.0991,
    "good_1d": null
   },
   {
    "date": "2026-12-17",
    "action": "hold",
    "amount": 0.0,
-   "exposure": 0.165
+   "exposure": 0.165,
+   "after_1d": 0.0439,
+   "good_1d": null
+  },
+  {
+   "date": "2026-12-18",
+   "action": "hold",
+   "amount": 0.0,
+   "exposure": 0.166
   }
  ],
  "hit_rate_5d": 0.42857142857142855,
