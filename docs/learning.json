@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-18T16:00-05:00",
+ "updated": "2026-12-19T09:20-05:00",
  "live_settings": "200/252/10/0.15",
  "shadow_settings": "200/252/5/0.1",
  "shadow_since": "2026-11-06",
  "days": 29,
  "days_needed": 126,
  "live": {
-  "total": -0.051529776722442744,
-  "sharpe": -1.765913010836782
+  "total": -0.0514652156887937,
+  "sharpe": -1.7633071537450358
  },
  "shadow": {
-  "total": -0.028238270255178444,
-  "sharpe": -1.4789047687795214
+  "total": -0.02819406813842318,
+  "sharpe": -1.4762847427839898
  },
  "promotions": [],
  "just_promoted": null,
@@ -83,7 +83,7 @@
    "exposure": 0.18,
    "after_1d": -0.0335,
    "good_1d": null,
-   "after_5d": 0.1019,
+   "after_5d": 0.1024,
    "good_5d": null
   },
   {
@@ -115,7 +115,7 @@
    "action": "hold",
    "amount": 0.0,
    "exposure": 0.165,
-   "after_1d": 0.0439,
+   "after_1d": 0.0443,
    "good_1d": null
   },
   {
