@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T13:13-05:00",
+ "updated": "2026-12-22T13:26-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 90963.2,
+ "equity": 90993.94,
  "start_equity": 100000.0,
- "total_pl": -9036.8,
- "total_pl_pct": -0.0904,
- "day_pl": -262.79,
- "day_pl_pct": -0.0029,
- "position_value": 11958.26,
+ "total_pl": -9006.06,
+ "total_pl_pct": -0.0901,
+ "day_pl": -232.05,
+ "day_pl_pct": -0.0025,
+ "position_value": 11989.0,
  "avg_entry": 127.1247,
- "invested_pct": 0.131,
+ "invested_pct": 0.132,
  "signal": {
-  "exposure": 0.235,
+  "exposure": 0.236,
   "trend": 0,
   "momentum": 1,
   "dip_buy": 0,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.007,
+ "spy_day": -0.0062,
  "market_open": true,
  "halted": false,
  "history": [
@@ -221,7 +221,7 @@
   },
   {
    "date": "2026-12-22",
-   "equity": 90963.2
+   "equity": 90993.94
   }
  ],
  "actions": [
@@ -548,6 +548,20 @@
     120.4,
     120.4,
     120.4
+   ],
+   [
+    1797963000,
+    120.565,
+    120.565,
+    120.565,
+    120.565
+   ],
+   [
+    1797963300,
+    120.56,
+    120.56,
+    120.56,
+    120.56
    ]
   ],
   "daily": [
@@ -1179,7 +1193,7 @@
     121.92,
     121.92,
     119.86,
-    120.4
+    120.56
    ]
   ],
   "fills": [
