@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24T10:57-05:00",
+ "updated": "2026-12-24T11:09-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 92175.57,
+ "equity": 92083.95,
  "start_equity": 100000.0,
- "total_pl": -7824.43,
- "total_pl_pct": -0.0782,
- "day_pl": 743.71,
- "day_pl_pct": 0.0081,
- "position_value": 32652.6,
+ "total_pl": -7916.05,
+ "total_pl_pct": -0.0792,
+ "day_pl": 652.09,
+ "day_pl_pct": 0.0071,
+ "position_value": 32603.66,
  "avg_entry": 124.8463,
  "invested_pct": 0.354,
  "signal": {
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": 0.0075,
+ "spy_day": 0.007,
  "market_open": true,
  "halted": false,
  "history": [
@@ -229,7 +229,7 @@
   },
   {
    "date": "2026-12-24",
-   "equity": 92175.57
+   "equity": 92083.95
   }
  ],
  "actions": [
@@ -297,44 +297,19 @@
  "sleeve": {
   "enabled": true,
   "share": 0.25,
-  "position": {
-   "date": "2026-12-24",
-   "time": "10:03",
-   "side": 1,
-   "side_name": "bet up",
-   "symbol": "SPXL",
-   "qty": 97,
-   "entry": 231.3,
-   "spy_at_entry": 739.17,
-   "value": 22504.97,
-   "open_pnl": 68.87
-  },
-  "pnl_total": 1375.57,
-  "pnl_today": 68.87,
-  "day_trades_used": 0,
+  "position": null,
+  "pnl_total": 1332.89,
+  "pnl_today": 26.19,
+  "day_trades_used": 1,
   "day_trade_limit": 3,
   "bands": {
-   "time": "10:32",
-   "spy": 739.64,
-   "upper": 739.31,
-   "lower": 731.81,
-   "vwap": 738.55
+   "time": "11:01",
+   "spy": 739.54,
+   "upper": 740.51,
+   "lower": 730.61,
+   "vwap": 738.85
   },
   "trades": [
-   {
-    "date": "2026-11-19",
-    "time": "12:01",
-    "side": -1,
-    "side_name": "bet down",
-    "symbol": "SPXS",
-    "qty": 769,
-    "entry": 28.94,
-    "spy_at_entry": 722.85,
-    "exit": 28.55,
-    "exit_time": "12:30",
-    "pnl": -299.91,
-    "reason": "rose back into the band"
-   },
    {
     "date": "2026-11-20",
     "time": "11:01",
@@ -432,9 +407,23 @@
     "exit_time": "15:51",
     "pnl": 5.48,
     "reason": "end of day"
+   },
+   {
+    "date": "2026-12-24",
+    "time": "10:03",
+    "side": 1,
+    "side_name": "bet up",
+    "symbol": "SPXL",
+    "qty": 97,
+    "entry": 231.3,
+    "spy_at_entry": 739.17,
+    "exit": 231.57,
+    "exit_time": "11:01",
+    "pnl": 26.19,
+    "reason": "fell back into the band"
    }
   ],
-  "next_check": "11:00"
+  "next_check": "11:30"
  },
  "log": [
   "Watching. Decision after 15:30 ET."
@@ -518,6 +507,20 @@
     126.85,
     126.735,
     126.81
+   ],
+   [
+    1798128000,
+    126.55,
+    126.615,
+    126.54,
+    126.605
+   ],
+   [
+    1798128300,
+    126.63,
+    126.63,
+    126.585,
+    126.61
    ]
   ],
   "daily": [
@@ -1163,7 +1166,7 @@
     125.115,
     126.85,
     125.115,
-    126.81
+    126.61
    ]
   ],
   "fills": [
