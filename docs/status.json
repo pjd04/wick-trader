@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:20-05:00",
+ "updated": "2026-12-25T16:50-05:00",
  "mode": "paper",
  "symbol": "UPRO",
  "equity": 92145.29,
@@ -427,7 +427,7 @@
     "reason": "fell back into the band"
    }
   ],
-  "next_check": "10:00"
+  "next_check": null
  },
  "log": [
   "Market closed."
