@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-27T16:50-05:00",
+ "updated": "2026-12-28T09:30-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 92145.29,
+ "equity": 91740.9,
  "start_equity": 100000.0,
- "total_pl": -7854.71,
- "total_pl_pct": -0.0785,
- "day_pl": 0.0,
- "day_pl_pct": 0.0,
- "position_value": 32665.48,
+ "total_pl": -8259.1,
+ "total_pl_pct": -0.0826,
+ "day_pl": -404.39,
+ "day_pl_pct": -0.0044,
+ "position_value": 32261.09,
  "avg_entry": 124.8463,
- "invested_pct": 0.354,
+ "invested_pct": 0.352,
  "signal": {
-  "exposure": 0.487,
+  "exposure": 0.485,
   "trend": 1,
   "momentum": 1,
   "dip_buy": 0,
@@ -23,8 +23,8 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.0002,
- "market_open": false,
+ "spy_day": -0.0044,
+ "market_open": true,
  "halted": false,
  "history": [
   {
@@ -242,15 +242,13 @@
   {
    "date": "2026-12-27",
    "equity": 92145.29
+  },
+  {
+   "date": "2026-12-28",
+   "equity": 91740.9
   }
  ],
  "actions": [
-  {
-   "date": "2026-12-10",
-   "action": "hold",
-   "amount": 0.0,
-   "exposure": 0.183
-  },
   {
    "date": "2026-12-11",
    "action": "hold",
@@ -304,6 +302,12 @@
    "action": "buy",
    "amount": 19550.84,
    "exposure": 0.474
+  },
+  {
+   "date": "2026-12-28",
+   "action": "catch-up hold",
+   "amount": 0.0,
+   "exposure": 0.485
   }
  ],
  "sleeve": {
@@ -311,16 +315,10 @@
   "share": 0.25,
   "position": null,
   "pnl_total": 1332.89,
-  "pnl_today": 26.19,
+  "pnl_today": 0.0,
   "day_trades_used": 1,
   "day_trade_limit": 3,
-  "bands": {
-   "time": "12:32",
-   "spy": 739.79,
-   "upper": 741.8,
-   "lower": 729.33,
-   "vwap": 739.27
-  },
+  "bands": null,
   "trades": [
    {
     "date": "2026-11-20",
@@ -435,10 +433,11 @@
     "reason": "fell back into the band"
    }
   ],
-  "next_check": null
+  "next_check": "10:00"
  },
  "log": [
-  "Market closed."
+  "Missed yesterday's close decision, caught up at the open.",
+  "Holding: target $32,703.34 is close to current $32,261.09"
  ],
  "chart": {
   "symbol": "UPRO",
@@ -606,13 +605,6 @@
    ]
   ],
   "daily": [
-   [
-    "2026-08-20",
-    150.36,
-    151.39,
-    148.0,
-    148.29
-   ],
    [
     "2026-08-21",
     150.055,
