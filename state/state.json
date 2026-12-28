@@ -2,7 +2,7 @@
  "account": "PA34J0XP5K55",
  "start_equity": 100000.0,
  "peak": 100060.02,
- "last_decision": "2026-12-24",
+ "last_decision": "2026-12-28",
  "halted": false,
  "history": [
   {
@@ -223,7 +223,7 @@
   },
   {
    "date": "2026-12-28",
-   "equity": 91975.29
+   "equity": 91970.14
   }
  ],
  "actions": [
@@ -442,6 +442,12 @@
    "action": "catch-up hold",
    "amount": 0.0,
    "exposure": 0.485
+  },
+  {
+   "date": "2026-12-28",
+   "action": "hold",
+   "amount": 0.0,
+   "exposure": 0.487
   }
  ]
 }
