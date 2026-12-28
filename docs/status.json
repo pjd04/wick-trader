@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:02-05:00",
+ "updated": "2026-12-28T14:06-05:00",
  "mode": "paper",
  "symbol": "UPRO",
  "equity": 91841.35,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.0032,
+ "spy_day": -0.0033,
  "market_open": true,
  "halted": false,
  "history": [
