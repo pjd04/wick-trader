@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-31T11:20-05:00",
+ "updated": "2026-12-31T11:33-05:00",
  "mode": "paper",
  "symbol": "UPRO",
- "equity": 90489.95,
+ "equity": 90500.31,
  "start_equity": 100000.0,
- "total_pl": -9510.05,
- "total_pl_pct": -0.0951,
- "day_pl": -261.59,
- "day_pl_pct": -0.0029,
- "position_value": 15702.99,
+ "total_pl": -9499.69,
+ "total_pl_pct": -0.095,
+ "day_pl": -251.23,
+ "day_pl_pct": -0.0028,
+ "position_value": 15677.59,
  "avg_entry": 123.42,
- "invested_pct": 0.174,
+ "invested_pct": 0.173,
  "signal": {
-  "exposure": 0.24,
+  "exposure": 0.239,
   "trend": 0,
   "momentum": 1,
   "dip_buy": 0,
@@ -23,7 +23,7 @@
    "vol": 0.15
   }
  },
- "spy_day": -0.0105,
+ "spy_day": -0.0111,
  "market_open": true,
  "halted": false,
  "history": [
@@ -257,7 +257,7 @@
   },
   {
    "date": "2026-12-31",
-   "equity": 90489.95
+   "equity": 90500.31
   }
  ],
  "actions": [
@@ -334,19 +334,19 @@
    "qty": 800,
    "entry": 27.67,
    "spy_at_entry": 725.01,
-   "value": 22404.0,
-   "open_pnl": 268.0
+   "value": 22439.76,
+   "open_pnl": 303.76
   },
-  "pnl_total": 1634.09,
-  "pnl_today": 268.0,
+  "pnl_total": 1669.85,
+  "pnl_today": 303.76,
   "day_trades_used": 1,
   "day_trade_limit": 3,
   "bands": {
-   "time": "11:00",
-   "spy": 723.18,
-   "upper": 733.07,
-   "lower": 724.84,
-   "vwap": 725.26
+   "time": "11:33",
+   "spy": 721.54,
+   "upper": 733.57,
+   "lower": 724.34,
+   "vwap": 724.53
   },
   "trades": [
    {
@@ -462,7 +462,7 @@
     "reason": "rose back into the band"
    }
   ],
-  "next_check": "11:30"
+  "next_check": "12:00"
  },
  "log": [
   "Watching. Decision after 15:30 ET."
@@ -581,6 +581,20 @@
     117.49,
     117.49,
     117.49
+   ],
+   [
+    1798734000,
+    117.42,
+    117.47,
+    117.42,
+    117.47
+   ],
+   [
+    1798734300,
+    117.12,
+    117.12,
+    117.07,
+    117.07
    ]
   ],
   "daily": [
@@ -1218,8 +1232,8 @@
     "2026-12-31",
     120.58,
     120.73,
-    117.37,
-    117.49
+    117.07,
+    117.07
    ]
   ],
   "fills": [
