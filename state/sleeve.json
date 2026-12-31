@@ -1,15 +1,6 @@
 {
  "day": "2026-12-31",
- "pos": {
-  "date": "2026-12-31",
-  "time": "10:31",
-  "side": -1,
-  "side_name": "bet down",
-  "symbol": "SPXS",
-  "qty": 800,
-  "entry": 27.67,
-  "spy_at_entry": 725.01
- },
+ "pos": null,
  "day_trades": [
   "2026-11-09",
   "2026-11-11",
@@ -24,7 +15,8 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-24",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "trades": [
   {
@@ -236,9 +228,23 @@
    "exit_time": "12:32",
    "pnl": 33.2,
    "reason": "rose back into the band"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "10:31",
+   "side": -1,
+   "side_name": "bet down",
+   "symbol": "SPXS",
+   "qty": 800,
+   "entry": 27.67,
+   "spy_at_entry": 725.01,
+   "exit": 27.87,
+   "exit_time": "15:31",
+   "pnl": 160.0,
+   "reason": "rose back into the band"
   }
  ],
- "pnl_total": 1366.09,
+ "pnl_total": 1526.09,
  "sigma": [
   0.002941,
   0.003361,
@@ -266,15 +272,16 @@
   240,
   270,
   300,
-  330
+  330,
+  360
  ],
  "entries_today": 1,
  "pnl_day_start": 1366.09,
  "bands": {
-  "time": "15:02",
-  "spy": 722.26,
-  "upper": 735.56,
-  "lower": 722.35,
-  "vwap": 722.43
+  "time": "15:31",
+  "spy": 723.15,
+  "upper": 735.51,
+  "lower": 722.4,
+  "vwap": 722.48
  }
 }
